@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Order eggless brownies in Kanpur">
+  <title>Order | The Brownie Batch, Kanpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">The Brownie Batch</a>
+      <button class="menu-btn" id="menu-btn" aria-label="Open menu">&#9776;</button>
+      <ul id="nav-list">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="about.html" >About</a></li>
+        <li><a href="menu.html" >Menu</a></li>
+        <li><a href="gallery.html" >Gallery</a></li>
+        <li><a href="contact.html" class="active">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-title"><h1>Place an Order</h1><p>Fill the form and your order opens on WhatsApp</p></div>
+
+    <section>
+      <div class="container two-col" style="align-items:flex-start">
+        <form id="order-form">
+          <h2 style="text-align:left;margin:0">Order form</h2>
+
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required placeholder="Full name">
+
+          <label for="qty">Number of boxes (8 brownies each)</label>
+          <input type="number" id="qty" name="qty" min="1" value="1" required>
+
+          <label for="occasion">Occasion</label>
+          <select id="occasion" name="occasion">
+            <option>Just for me</option>
+            <option>Birthday</option>
+            <option>Festival gifting</option>
+            <option>Wedding or event</option>
+            <option>Other</option>
+          </select>
+
+          <label for="date">Date needed (book in advance)</label>
+          <input type="date" id="date" name="date" required>
+
+          <label for="address">Delivery address in Kanpur</label>
+          <textarea id="address" name="address" rows="3" required placeholder="House no, area, landmark"></textarea>
+
+          <label for="notes">Anything else? (optional)</label>
+          <textarea id="notes" name="notes" rows="2" placeholder="Message on box, bulk order details, etc."></textarea>
+
+          <div class="total-box" id="total-text" aria-live="polite"></div>
+          <button class="btn" type="submit">Send order on WhatsApp</button>
+        </form>
+
+        <aside>
+          <h2 style="text-align:left">Good to know</h2>
+          <div class="note">
+            <ul>
+              <li>Delivery only in <strong>Kanpur</strong>.</li>
+              <li>Free delivery above <span class="free-above">Rs. 699</span>.</li>
+              <li>Events and gifting orders must be booked in advance.</li>
+              <li>All brownies are eggless and home baked.</li>
+            </ul>
+          </div>
+          <p>Prefer to talk? <a class="btn wa-link" href="#">Chat on WhatsApp</a></p>
+          <p><strong>Location:</strong> Kanpur, Uttar Pradesh</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>The Brownie Batch</strong> | Eggless, home baked brownies in Kanpur</p>
+    <p><a class="wa-link" href="#">Chat on WhatsApp</a> | <a href="contact.html">Place an order</a></p>
+    <p>&copy; <span id="year">2026</span> The Brownie Batch.</p>
+  </footer>
+  <a class="wa-float wa-link" href="#">Order on WhatsApp</a>
+  <script src="script.js"></script>
+</body>
+</html>
